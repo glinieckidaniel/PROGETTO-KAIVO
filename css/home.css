@@ -1,0 +1,17 @@
+.pagina {
+  padding: 96px 0 120px;
+  background: var(--crema);
+}
+
+.pagina .contenitore > p {
+  font-size: 1.15rem;
+}
+
+.bt {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 13px 26px;
+  border-radius: 999px;
+  background: var(--arancio);
+  font-weight: 600;
+}
