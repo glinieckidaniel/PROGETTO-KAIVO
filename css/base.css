@@ -1,0 +1,157 @@
+:root {
+  --bianco: #ffffff;
+  --crema: #fff8f0;
+  --inchiostro: #3c1200;
+  --marrone: #b24c09;
+  --arancio: #ff6c07;
+  --linea: #eadfd3;
+  --grigio: #7a6558;
+  --raggio: 14px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--inchiostro);
+  background: var(--bianco);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contenitore {
+  width: min(1180px, 92%);
+  margin: 0 auto;
+}
+
+h1 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(2.6rem, 6vw, 4.4rem);
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+h1 em {
+  color: var(--arancio);
+}
+
+.occhiello {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--marrone);
+}
+
+.pagina {
+  padding: 56px 0 80px;
+}
+
+.pagina .contenitore > p {
+  max-width: 36em;
+  margin-top: 14px;
+} 
+
+.intestazione {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bianco);
+  border-bottom: 1px solid var(--linea);
+}
+
+.riga {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  height: 70px;
+}
+
+.logo img {
+  height: 34px;
+  width: auto;
+}
+
+.menu {
+  display: flex;
+  gap: 6px;
+}
+
+.menu a {
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-weight: 500;
+}
+
+.menu a:hover {
+  background: var(--crema);
+}
+
+.menu a.attivo {
+  color: var(--marrone);
+}
+
+.carrello-bt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: var(--inchiostro);
+  color: var(--bianco);
+  font-weight: 500;
+}
+
+.badge {
+  display: grid;
+  place-items: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--arancio);
+  color: var(--inchiostro);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .riga {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 12px 0;
+  }
+
+  .menu {
+    order: 3;
+    width: 100%;
+  }
+
+  .menu a {
+    padding: 8px 10px;
+    white-space: nowrap;
+  }
+}
+.piede {
+  padding: 28px 0;
+  background: var(--inchiostro);
+  color: var(--crema);
+  font-size: 0.9rem;
+}

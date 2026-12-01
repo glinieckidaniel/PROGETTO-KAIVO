@@ -1,0 +1,7 @@
+.pagina {
+  min-height: 60vh;
+}
+
+.pagina .contenitore > p {
+  color: var(--grigio);
+}
