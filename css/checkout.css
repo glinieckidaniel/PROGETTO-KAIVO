@@ -5,3 +5,16 @@
 .pagina .contenitore > p {
   color: var(--grigio);
 }
+
+.messaggio {
+  margin-top: 18px;
+  font-weight: 600;
+}
+
+.messaggio.errore {
+  color: #c0392b;
+}
+
+.messaggio.ok {
+  color: #2e8b4a;
+}
