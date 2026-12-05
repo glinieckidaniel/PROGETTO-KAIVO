@@ -7,15 +7,6 @@
   font-size: 1.15rem;
 }
 
-.bt {
-  display: inline-block;
-  margin-top: 28px;
-  padding: 13px 26px;
-  border-radius: 999px;
-  background: var(--arancio);
-  font-weight: 600;
-}
-
 h2 {
   font-family: 'Barlow Condensed', sans-serif;
   font-size: clamp(2rem, 4vw, 3rem);
