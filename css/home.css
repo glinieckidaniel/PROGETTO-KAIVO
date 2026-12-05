@@ -15,3 +15,54 @@
   background: var(--arancio);
   font-weight: 600;
 }
+
+h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.vantaggi {
+  padding: 40px 0;
+  border-bottom: 1px solid var(--linea);
+}
+
+.vantaggi-griglia {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.vantaggio p {
+  color: var(--grigio);
+  font-size: 0.92rem;
+}
+
+.categorie {
+  padding: 72px 0 96px;
+}
+
+.categorie-griglia {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.categoria {
+  padding: 24px 22px;
+  border: 1px solid var(--linea);
+  border-radius: var(--raggio);
+  background: var(--crema);
+}
+
+.categoria:hover {
+  border-color: var(--arancio);
+  background: var(--bianco);
+}
+
+.categoria p {
+  color: var(--grigio);
+  font-size: 0.92rem;
+}
