@@ -68,6 +68,19 @@ h1 em {
   margin-top: 14px;
 } 
 
+.bt {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 13px 26px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--arancio);
+  color: var(--inchiostro);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
 .intestazione {
   position: sticky;
   top: 0;
