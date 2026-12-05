@@ -81,6 +81,41 @@ h1 em {
   cursor: pointer;
 }
 
+.modulo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 520px;
+  margin-top: 28px;
+}
+
+.modulo label {
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.modulo input,
+.modulo select,
+.modulo textarea {
+  padding: 12px 14px;
+  border: 1.5px solid var(--linea);
+  border-radius: 10px;
+  background: var(--bianco);
+  color: inherit;
+  font: inherit;
+}
+
+.modulo input:focus,
+.modulo select:focus,
+.modulo textarea:focus {
+  outline: none;
+  border-color: var(--arancio);
+}
+
+.modulo .bt {
+  align-self: flex-start;
+}
+
 .intestazione {
   position: sticky;
   top: 0;
