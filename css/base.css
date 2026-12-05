@@ -72,8 +72,17 @@ h1 em {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: var(--bianco);
-  border-bottom: 1px solid var(--linea);
+  padding-top: 12px;
+}
+
+.intestazione .riga {
+  padding: 0 10px 0 24px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(78, 34, 10, 0.94), rgba(30, 10, 2, 0.94));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 14px 34px rgba(30, 10, 2, 0.28);
+  backdrop-filter: blur(14px) saturate(1.4);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
 }
 
 .riga {
@@ -81,7 +90,7 @@ h1 em {
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  height: 70px;
+  height: 64px;
 }
 
 .logo img {
@@ -97,15 +106,16 @@ h1 em {
 .menu a {
   padding: 8px 14px;
   border-radius: 999px;
+  color: var(--crema);
   font-weight: 500;
 }
 
 .menu a:hover {
-  background: var(--crema);
+  background: rgba(255, 255, 255, 0.1);
 }
 
 .menu a.attivo {
-  color: var(--marrone);
+  color: var(--arancio);
 }
 
 .carrello-bt {
@@ -114,9 +124,9 @@ h1 em {
   gap: 8px;
   padding: 9px 16px;
   border-radius: 999px;
-  background: var(--inchiostro);
-  color: var(--bianco);
-  font-weight: 500;
+  background: var(--arancio);
+  color: var(--inchiostro);
+  font-weight: 600;
 }
 
 .badge {
@@ -126,8 +136,8 @@ h1 em {
   height: 22px;
   padding: 0 6px;
   border-radius: 999px;
-  background: var(--arancio);
-  color: var(--inchiostro);
+  background: var(--inchiostro);
+  color: var(--bianco);
   font-size: 0.78rem;
   font-weight: 700;
 }
