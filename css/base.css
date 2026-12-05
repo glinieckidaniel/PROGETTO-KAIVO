@@ -149,13 +149,19 @@ h1 em {
     padding: 12px 0;
   }
 
+  .intestazione .riga {
+    padding: 10px 10px 8px 18px;
+    border-radius: 24px;
+  }
+
   .menu {
     order: 3;
+    justify-content: space-between;
     width: 100%;
   }
 
   .menu a {
-    padding: 8px 10px;
+    padding: 8px 6px;
     white-space: nowrap;
   }
 }
