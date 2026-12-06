@@ -1,11 +1,18 @@
 const griglia = document.getElementById('griglia');
 const bottoni = document.querySelectorAll('.filtro');
+const ricerca = document.getElementById('ricerca');
 
 let prodotti = [];
 let categoria = 'Tutti';
 
 function mostraProdotti(lista) {
   griglia.innerHTML = '';
+
+  if (lista.length === 0) {
+    griglia.innerHTML = '<p class="vuoto">Nessun prodotto trovato.</p>';
+    return;
+  }
+
   lista.forEach(prodotto => {
     const scheda = document.createElement('article');
     scheda.className = 'scheda';
@@ -24,7 +31,10 @@ function mostraProdotti(lista) {
 }
 
 function aggiorna() {
-  const lista = prodotti.filter(prodotto => categoria === 'Tutti' || prodotto.categoria === categoria);
+  const testo = ricerca.value.trim().toLowerCase();
+  const lista = prodotti
+    .filter(prodotto => categoria === 'Tutti' || prodotto.categoria === categoria)
+    .filter(prodotto => prodotto.nome.toLowerCase().includes(testo));
   mostraProdotti(lista);
 }
 
@@ -36,6 +46,8 @@ bottoni.forEach(bottone => {
     aggiorna();
   });
 });
+
+ricerca.addEventListener('input', aggiorna);
 
 fetch('../data/prodotti.json')
   .then(risposta => risposta.json())
