@@ -1,6 +1,7 @@
 const griglia = document.getElementById('griglia');
 const bottoni = document.querySelectorAll('.filtro');
 const ricerca = document.getElementById('ricerca');
+const ordine = document.getElementById('ordine');
 
 let prodotti = [];
 let categoria = 'Tutti';
@@ -35,6 +36,14 @@ function aggiorna() {
   const lista = prodotti
     .filter(prodotto => categoria === 'Tutti' || prodotto.categoria === categoria)
     .filter(prodotto => prodotto.nome.toLowerCase().includes(testo));
+
+  if (ordine.value === 'crescente') {
+    lista.sort((a, b) => a.prezzo - b.prezzo);
+  }
+  if (ordine.value === 'decrescente') {
+    lista.sort((a, b) => b.prezzo - a.prezzo);
+  }
+
   mostraProdotti(lista);
 }
 
@@ -48,6 +57,7 @@ bottoni.forEach(bottone => {
 });
 
 ricerca.addEventListener('input', aggiorna);
+ordine.addEventListener('change', aggiorna);
 
 fetch('../data/prodotti.json')
   .then(risposta => risposta.json())
