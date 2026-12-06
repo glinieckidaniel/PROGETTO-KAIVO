@@ -1,4 +1,8 @@
 const griglia = document.getElementById('griglia');
+const bottoni = document.querySelectorAll('.filtro');
+
+let prodotti = [];
+let categoria = 'Tutti';
 
 function mostraProdotti(lista) {
   griglia.innerHTML = '';
@@ -19,6 +23,23 @@ function mostraProdotti(lista) {
   });
 }
 
+function aggiorna() {
+  const lista = prodotti.filter(prodotto => categoria === 'Tutti' || prodotto.categoria === categoria);
+  mostraProdotti(lista);
+}
+
+bottoni.forEach(bottone => {
+  bottone.addEventListener('click', () => {
+    bottoni.forEach(b => b.classList.remove('attivo'));
+    bottone.classList.add('attivo');
+    categoria = bottone.dataset.categoria;
+    aggiorna();
+  });
+});
+
 fetch('../data/prodotti.json')
   .then(risposta => risposta.json())
-  .then(prodotti => mostraProdotti(prodotti));
+  .then(dati => {
+    prodotti = dati;
+    aggiorna();
+  });
