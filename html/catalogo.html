@@ -33,6 +33,22 @@
         <div class="contenitore">
             <span class="occhiello">Il negozio</span>
             <h1>Catalogo</h1>
+            <div class="strumenti">
+  <div class="filtri">
+    <button class="filtro attivo" data-categoria="Tutti">Tutti</button>
+    <button class="filtro" data-categoria="Arabica">Arabica</button>
+    <button class="filtro" data-categoria="Robusta">Robusta</button>
+    <button class="filtro" data-categoria="Bustine">Bustine</button>
+    <button class="filtro" data-categoria="Accessori">Accessori</button>
+    <button class="filtro" data-categoria="Abbonamenti">Abbonamenti</button>
+  </div>
+  <input type="search" id="ricerca" placeholder="Cerca un prodotto">
+                  <select id="ordine">
+                    <option value="">Ordina per</option>
+                    <option value="crescente">Prezzo più basso</option>
+                    <option value="decrescente">Prezzo più alto</option>
+                </select> 
+</div>
             <div class="griglia" id="griglia"></div>
         </div>
     </main>

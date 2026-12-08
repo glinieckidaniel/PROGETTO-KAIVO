@@ -1,0 +1,110 @@
+[
+  {
+    "id": "miscelacasa",
+    "nome": "Miscela Casa",
+    "categoria": "Arabica",
+    "prezzo": 9.90,
+    "formato": "250 g",
+    "descrizione": "Equilibrata e rotonda, per tutti i giorni.",
+    "immagine": "../img/prodotti/miscelacasa.webp"
+  },
+  {
+    "id": "arabicaetiopia",
+    "nome": "Arabica Etiopia",
+    "categoria": "Arabica",
+    "prezzo": 12.50,
+    "formato": "250 g",
+    "descrizione": "Vivace e profumato, con note di agrumi e fiori.",
+    "immagine": "../img/prodotti/arabicaetiopia.webp"
+  },
+  {
+    "id": "arabicabrasile",
+    "nome": "Arabica Brasile",
+    "categoria": "Arabica",
+    "prezzo": 10.90,
+    "formato": "250 g",
+    "descrizione": "Morbido e dolce, con note di cioccolato.",
+    "immagine": "../img/prodotti/arabicabrasile.webp"
+  },
+  {
+    "id": "robustaintensa",
+    "nome": "Robusta Intensa",
+    "categoria": "Robusta",
+    "prezzo": 8.90,
+    "formato": "250 g",
+    "descrizione": "Corpo pieno e crema abbondante.",
+    "immagine": "../img/prodotti/robustaintensa.webp"
+  },
+  {
+    "id": "espressoforte",
+    "nome": "Espresso Forte",
+    "categoria": "Robusta",
+    "prezzo": 9.50,
+    "formato": "250 g",
+    "descrizione": "Tostato scuro, pensato per l'espresso.",
+    "immagine": "../img/prodotti/espressoforte.webp"
+  },
+  {
+    "id": "bustinesingole",
+    "nome": "Bustine Singole",
+    "categoria": "Bustine",
+    "prezzo": 7.90,
+    "formato": "10 bustine",
+    "descrizione": "Una bustina, una tazza. Comode in viaggio.",
+    "immagine": "../img/prodotti/bustinesingole.webp"
+  },
+  {
+    "id": "bustinedecaf",
+    "nome": "Bustine Decaffeinato",
+    "categoria": "Bustine",
+    "prezzo": 8.50,
+    "formato": "10 bustine",
+    "descrizione": "Il caffè della sera, senza caffeina.",
+    "immagine": "../img/prodotti/bustinedecaf.webp"
+  },
+  {
+    "id": "dripper",
+    "nome": "Dripper in ceramica",
+    "categoria": "Accessori",
+    "prezzo": 18.00,
+    "formato": "1-2 tazze",
+    "descrizione": "Per il caffè filtrato fatto a mano.",
+    "immagine": "../img/prodotti/dripper.webp"
+  },
+  {
+    "id": "moka",
+    "nome": "Moka in alluminio",
+    "categoria": "Accessori",
+    "prezzo": 24.00,
+    "formato": "3 tazze",
+    "descrizione": "La moka di sempre, per un caffè intenso.",
+    "immagine": "../img/prodotti/moka.webp"
+  },
+  {
+    "id": "filtri",
+    "nome": "Filtri di carta",
+    "categoria": "Accessori",
+    "prezzo": 6.50,
+    "formato": "100 pezzi",
+    "descrizione": "Filtri in carta per il dripper.",
+    "immagine": "../img/prodotti/filtri.webp"
+  },
+  {
+    "id": "abbonamentomensile",
+    "nome": "Abbonamento mensile",
+    "categoria": "Abbonamenti",
+    "prezzo": 19.00,
+    "formato": "2 × 250 g al mese",
+    "descrizione": "Due confezioni a casa ogni mese.",
+    "immagine": "../img/prodotti/abbonamentomensile.webp"
+  },
+  {
+    "id": "abbonamentoquindicinale",
+    "nome": "Abbonamento ogni 15 giorni",
+    "categoria": "Abbonamenti",
+    "prezzo": 34.00,
+    "formato": "2 × 250 g ogni 15 giorni",
+    "descrizione": "Per chi beve tanto caffè.",
+    "immagine": "../img/prodotti/abbonamentoquindicinale.webp"
+  }
+]
