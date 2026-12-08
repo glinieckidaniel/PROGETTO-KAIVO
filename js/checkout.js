@@ -1,6 +1,13 @@
 const form = document.getElementById('form-checkout');
 const messaggio = document.getElementById('messaggio');
 
+const totaleOrdine = document.getElementById('totale-ordine');
+function mostraTotale() {
+  totaleOrdine.textContent = formattaPrezzo(calcolaTotali(leggiCarrello()).totale)
+}
+
+mostraTotale();
+
 function mostra(testo, tipo) {
   messaggio.textContent = testo;
   messaggio.className = 'messaggio ' + tipo;
@@ -8,6 +15,10 @@ function mostra(testo, tipo) {
 
 form.addEventListener('submit', evento => {
   evento.preventDefault();
+  if (leggiCarrello().length === 0) {
+    mostra('Il carrello è vuoto: aggiungi almeno un prodotto.', 'errore');
+    return;
+  }
 
   const nome = document.getElementById('nome').value.trim();
   const email = document.getElementById('email').value.trim();
@@ -38,4 +49,6 @@ form.addEventListener('submit', evento => {
 
   mostra('Ordine confermato! Grazie per aver scelto KAIVO.', 'ok');
   form.reset();
+  salvaCarrello([]);
+  mostraTotale();
 });
