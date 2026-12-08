@@ -15,6 +15,10 @@ function mostra(testo, tipo) {
 
 form.addEventListener('submit', evento => {
   evento.preventDefault();
+  if (leggiCarrello().length === 0) {
+    mostra('Il carrello è vuoto: aggiungi almeno un prodotto.', 'errore');
+    return;
+  }
 
   const nome = document.getElementById('nome').value.trim();
   const email = document.getElementById('email').value.trim();
@@ -45,4 +49,6 @@ form.addEventListener('submit', evento => {
 
   mostra('Ordine confermato! Grazie per aver scelto KAIVO.', 'ok');
   form.reset();
+  salvaCarrello([]);
+  mostraTotale();
 });
