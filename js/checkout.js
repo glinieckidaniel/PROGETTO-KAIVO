@@ -1,6 +1,13 @@
 const form = document.getElementById('form-checkout');
 const messaggio = document.getElementById('messaggio');
 
+const totaleOrdine = document.getElementById('totale-ordine');
+function mostraTotale() {
+  totaleOrdine.textContent = formattaPrezzo(calcolaTotali(leggiCarrello()).totale)
+}
+
+mostraTotale();
+
 function mostra(testo, tipo) {
   messaggio.textContent = testo;
   messaggio.className = 'messaggio ' + tipo;
