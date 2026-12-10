@@ -72,6 +72,11 @@ function apriModale(prodotto) {
   `;
   velo.classList.add('aperto');
   document.getElementById('chiudi').addEventListener('click', chiudiModale);
+    document.getElementById('aggiungi').addEventListener('click', () => {
+    const scelta = document.getElementById('opzione');
+    aggiungiAlCarrello(prodotto, scelta ? scelta.value : '');
+    document.getElementById('aggiunto').textContent = 'Aggiunto al carrello!';
+  });
 }
 
 function chiudiModale() {
