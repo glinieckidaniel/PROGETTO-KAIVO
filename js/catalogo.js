@@ -29,6 +29,7 @@ function mostraProdotti(lista) {
       </div>
     `;
     griglia.appendChild(scheda);
+    scheda.addEventListener('click', () => apriModale(prodotto));
   });
 }
 
@@ -47,6 +48,47 @@ function aggiorna() {
 
   mostraProdotti(lista);
 }
+
+const velo = document.getElementById('velo');
+const modale = document.getElementById('modale');
+
+function apriModale(prodotto) {
+  const opzioni = prodotto.opzioni.map(opzione => `<option>${opzione}</option>`).join('');
+  modale.innerHTML = `
+    <button class="chiudi" id="chiudi">×</button>
+    <img src="${prodotto.immagine}" alt="${prodotto.nome}">
+    <div class="modale-info">
+      <span class="scheda-categoria">${prodotto.categoria}</span>
+      <h2>${prodotto.nome}</h2>
+      <p>${prodotto.descrizione}</p>
+      <p>Formato: ${prodotto.formato}</p>
+      ${opzioni ? `<label for="opzione">Macinatura</label><select id="opzione">${opzioni}</select>` : ''}
+      <b>${formattaPrezzo(prodotto.prezzo)}</b>
+      <button class="bt" id="aggiungi" ${prodotto.disponibile ? '' : 'disabled'}>
+        ${prodotto.disponibile ? 'Aggiungi al carrello' : 'Non disponibile'}
+      </button>
+      <p class="aggiunto" id="aggiunto"></p>
+    </div>
+  `;
+  velo.classList.add('aperto');
+  document.getElementById('chiudi').addEventListener('click', chiudiModale);
+}
+
+function chiudiModale() {
+  velo.classList.remove('aperto');
+}
+
+velo.addEventListener('click', evento => {
+  if (evento.target === velo) {
+    chiudiModale();
+  }
+});
+
+document.addEventListener('keydown', evento => {
+  if (evento.key === 'Escape') {
+    chiudiModale();
+  }
+});
 
 bottoni.forEach(bottone => {
   bottone.addEventListener('click', () => {
