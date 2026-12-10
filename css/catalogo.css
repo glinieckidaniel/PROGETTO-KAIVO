@@ -112,3 +112,14 @@
 .vuoto {
   color: var(--grigio);
 }
+
+.esaurito {
+  align-self: flex-start;
+  margin-top: 6px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #fdecec;
+  color: #c0392b;
+  font-size: 0.78rem;
+  font-weight: 600;
+}

@@ -20,6 +20,7 @@ function mostraProdotti(lista) {
     scheda.innerHTML = `
       <img src="${prodotto.immagine}" alt="${prodotto.nome}">
       <span class="scheda-categoria">${prodotto.categoria}</span>
+      ${prodotto.disponibile ? '' : '<span class="esaurito">Non disponibile</span>'}
       <h3>${prodotto.nome}</h3>
       <p>${prodotto.descrizione}</p>
       <div class="scheda-fondo">
