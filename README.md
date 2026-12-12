@@ -8,6 +8,16 @@ Sul sito puoi comprare caffè in grani, macinato o in bustine, gli accessori per
 
 Il sito è stato fatto dall'agenzia **JDYP** (Jaspreet, Daniel, Yaroslav Protocol) per le committenti Prof.ssa Villani Valentina e Anna de Vincentiis.
 
+## Funzionalità
+
+- Catalogo di 12 prodotti caricati con JavaScript da `data/prodotti.json`
+- Filtri per categoria, ricerca in tempo reale e ordinamento per prezzo
+- Finestra con i dettagli del prodotto, scelta della macinatura e pulsante "Aggiungi al carrello"
+- Carrello con quantità, rimozione, subtotale, spedizione gratuita sopra i 50 € e totale, salvato nel `localStorage`
+- Numero degli articoli nel carrello sempre aggiornato nell'header
+- Checkout con controllo dei dati, messaggio di conferma e carrello svuotato
+- Sito utilizzabile da smartphone, tablet e computer
+
 ## Stack tecnologico
 
 - **HTML5**: struttura delle pagine
