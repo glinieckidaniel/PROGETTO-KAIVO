@@ -26,6 +26,16 @@ Il sito è stato fatto dall'agenzia **JDYP** (Jaspreet, Daniel, Yaroslav Protoco
 2. Apri la cartella in **VS Code**, fai clic destro su `html/index.html` e scegli **Open with Live Server** (estensione Live Server).
    Il sito si apre nel browser.
 
+## Flusso di lavoro Git
+
+Usiamo **GitHub Flow**:
+
+- `main` è sempre funzionante e protetto: non si fa mai push diretto su `main`.
+- Per ogni funzionalità o correzione si crea un ramo nuovo partendo da `main` aggiornato.
+- Il lavoro torna in `main` solo con una **Pull Request**, approvata da almeno un altro componente del gruppo.
+- Chi ha aperto la Pull Request fa il merge e poi cancella il ramo.
+- Commit piccoli, con i prefissi `feat:`, `fix:`, `style:`, `docs:`, `refactor:`.
+
 ## Struttura del progetto
 
 ```
