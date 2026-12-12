@@ -14,8 +14,7 @@ function mostraCarrello() {
   lista.innerHTML = '';
   mostraTotali(carrello);
   if (carrello.length === 0) {
-    lista.innerHTML = '<p class="vuoto">Il tuo carrello è vuoto. <a href="catalogo.html">Vai al 
-catalogo</a></p>';
+    lista.innerHTML = '<p class="vuoto">Il tuo carrello è vuoto. <a href="catalogo.html">Vai al catalogo</a></p>';
     return;
   }
   carrello.forEach((articolo, indice) => {
