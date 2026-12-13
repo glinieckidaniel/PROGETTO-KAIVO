@@ -113,15 +113,34 @@
   color: var(--grigio);
 }
 
+.scheda {
+  position: relative;
+}
+
 .esaurito {
-  align-self: flex-start;
-  margin-top: 6px;
-  padding: 2px 10px;
-  border-radius: 999px;
-  background: #fdecec;
-  color: #c0392b;
-  font-size: 0.78rem;
-  font-weight: 600;
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  color: var(--inchiostro);
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.scheda:has(.esaurito) img {
+  opacity: 0.3;
+  filter: grayscale(1);
+}
+
+.scheda:has(.esaurito) .scheda-fondo b {
+  color: var(--grigio);
+  text-decoration: line-through;
 }
 
 .scheda {
