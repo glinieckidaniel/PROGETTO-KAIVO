@@ -1,12 +1,3 @@
-.pagina {
-  padding: 96px 0 120px;
-  background: var(--crema);
-}
-
-.pagina .contenitore > p {
-  font-size: 1.15rem;
-}
-
 h2 {
   font-family: 'Barlow Condensed', sans-serif;
   font-size: clamp(2rem, 4vw, 3rem);
@@ -14,56 +5,369 @@ h2 {
   text-transform: uppercase;
 }
 
+.eroe {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 92vh;
+  margin-top: -76px;
+  overflow: hidden;
+  background: #1b0a02;
+  color: var(--bianco);
+}
+
+.eroe-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.eroe-velo {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(14, 5, 0, 0.8), rgba(14, 5, 0, 0.2));
+}
+
+.eroe-testo {
+  position: relative;
+  padding: 150px 0 120px;
+  animation: sale 0.9s ease both;
+}
+
+.eroe .occhiello {
+  color: var(--arancio);
+}
+
+.eroe p {
+  max-width: 30em;
+  margin-top: 16px;
+  font-size: 1.2rem;
+  color: #f1dfcf;
+}
+
+.eroe .bt {
+  margin-right: 10px;
+}
+
+@keyframes sale {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+}
+
 .vantaggi {
-  padding: 40px 0;
-  border-bottom: 1px solid var(--linea);
+  padding-top: 46px;
 }
 
 .vantaggi-griglia {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.vantaggio {
+  padding: 0 28px;
+}
+
+.vantaggio:first-child {
+  padding-left: 0;
+}
+
+.vantaggio + .vantaggio {
+  border-left: 1px solid var(--linea);
+}
+
+.vantaggio b {
+  display: block;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 3rem;
+  line-height: 1;
+  color: var(--marrone);
 }
 
 .vantaggio p {
+  margin-top: 8px;
   color: var(--grigio);
-  font-size: 0.92rem;
+}
+
+.vantaggio strong {
+  color: var(--inchiostro);
+  font-weight: 600;
+}
+
+.viaggio {
+  padding: 100px 0 40px;
+}
+
+.titolo-centro {
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.blocco {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.blocco img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 26px;
+  box-shadow: 0 30px 60px rgba(60, 18, 0, 0.22);
+}
+
+.blocco.inverso img {
+  order: 2;
+}
+
+.numero {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 5rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--arancio);
+}
+
+.blocco h3 {
+  margin: 4px 0 12px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(1.9rem, 3.4vw, 2.6rem);
+  text-transform: uppercase;
+}
+
+.blocco p {
+  max-width: 26em;
+  color: var(--grigio);
+  font-size: 1.12rem;
 }
 
 .categorie {
-  padding: 72px 0 96px;
+  padding: 80px 0;
+  background: var(--crema);
 }
 
-.categorie-griglia {
+.mosaico {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 230px;
   gap: 16px;
   margin-top: 28px;
 }
 
-.categoria {
-  padding: 24px 22px;
-  border: 1px solid var(--linea);
+.tessera {
+  position: relative;
+  overflow: hidden;
   border-radius: var(--raggio);
-  background: var(--crema);
+  color: var(--bianco);
 }
 
-.categoria:hover {
-  border-color: var(--arancio);
-  background: var(--bianco);
+.tessera.grande {
+  grid-column: span 2;
+  grid-row: span 2;
 }
 
-.categoria p {
-  color: var(--grigio);
+.tessera img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s;
+}
+
+.tessera:hover img {
+  transform: scale(1.08);
+}
+
+.tessera div {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+  background: linear-gradient(rgba(14, 5, 0, 0) 40%, rgba(14, 5, 0, 0.85));
+}
+
+.tessera h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.9rem;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+.tessera p {
+  color: #f1dfcf;
   font-size: 0.92rem;
 }
 
-@media (max-width: 700px) {
-  .pagina {
-    padding: 56px 0 72px;
+.evidenza {
+  padding: 80px 0;
+}
+
+.evidenza-griglia {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.prodotto {
+  padding: 14px;
+  border: 1px solid var(--linea);
+  border-radius: var(--raggio);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.prodotto:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(60, 18, 0, 0.14);
+}
+
+.prodotto img {
+  margin-bottom: 14px;
+  border-radius: 10px;
+  background: var(--crema);
+}
+
+.prodotto .occhiello {
+  font-size: 0.75rem;
+}
+
+.prodotto h3 {
+  font-size: 1.1rem;
+}
+
+.piani {
+  padding: 70px 0;
+  background: var(--crema);
+}
+
+.piani-griglia {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.piani h2 {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+
+.piani .occhiello {
+  color: var(--arancio);
+}
+
+.piani-griglia > div > p {
+  margin: 8px 0 22px;
+  color: var(--grigio);
+}
+
+.piani-schede {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  max-width: 520px;
+}
+
+.piano {
+  padding: 18px 20px;
+  border: 2px solid var(--linea);
+  border-radius: 18px;
+  background: var(--bianco);
+  transition: border-color 0.2s;
+}
+
+.piano:hover {
+  border-color: var(--arancio);
+}
+
+.piano.forte {
+  border-color: var(--arancio);
+  background: var(--arancio);
+}
+
+.piano.forte:hover {
+  border-color: var(--inchiostro);
+}
+
+.piano h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.15rem;
+  text-transform: uppercase;
+}
+
+.piano b {
+  display: block;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 2.4rem;
+  line-height: 1.1;
+}
+
+.piani-foto {
+  width: 100%;
+  max-width: 340px;
+  justify-self: center;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 22px;
+  box-shadow: 0 0 0 4px var(--arancio);
+}
+
+@media (max-width: 800px) {
+  .vantaggi-griglia,
+  .blocco,
+  .piani-griglia {
+    grid-template-columns: 1fr;
   }
 
-  .categorie {
-    padding: 48px 0 64px;
+  .vantaggio,
+  .vantaggio:first-child {
+    padding: 16px 0;
+  }
+
+  .vantaggio + .vantaggio {
+    border-left: 0;
+    border-top: 1px solid var(--linea);
+  }
+
+  .blocco {
+    gap: 24px;
+    margin-bottom: 56px;
+  }
+
+  .blocco.inverso img {
+    order: 0;
+  }
+
+  .mosaico {
+    grid-template-columns: 1fr 1fr;
+    grid-auto-rows: 170px;
+  }
+
+  .tessera div {
+    padding: 14px;
+  }
+
+  .tessera h3 {
+    font-size: 1.35rem;
+  }
+
+  .piani-foto {
+    display: none;
+  }
+}
+
+@media (max-width: 500px) {
+  .eroe-testo {
+    padding: 140px 0 100px;
+  }
+
+  .piani-schede {
+    grid-template-columns: 1fr;
   }
 }
