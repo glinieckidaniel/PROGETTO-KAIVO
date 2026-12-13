@@ -59,9 +59,18 @@
                 </select>
                 <button class="bt" type="submit">Conferma ordine</button>
             </form>
-            <div class="messaggio" id="messaggio"></div>
+            <p class="messaggio" id="messaggio"></p>
         </div>
     </main>
+    <dialog class="grazie" id="conferma">
+        <img src="../img/kaivologotransparentbackground.png" alt="KAIVO">
+        <h2>Ordine confermato</h2>
+        <p id="testo-conferma"></p>
+        <div class="riepilogo-ordine" id="riepilogo-ordine"></div>
+        <form method="dialog">
+            <button class="bt">Chiudi</button>
+        </form>
+    </dialog>
     <footer class="piede">
         <div class="contenitore piede-griglia">
             <div>

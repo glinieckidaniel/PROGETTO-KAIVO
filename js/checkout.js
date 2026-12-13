@@ -1,5 +1,8 @@
 const form = document.getElementById('form-checkout');
 const messaggio = document.getElementById('messaggio');
+const conferma = document.getElementById('conferma');
+const testoConferma = document.getElementById('testo-conferma');
+const riepilogoOrdine = document.getElementById('riepilogo-ordine');
 
 const totaleOrdine = document.getElementById('totale-ordine');
 function mostraTotale() {
@@ -8,46 +11,85 @@ function mostraTotale() {
 
 mostraTotale();
 
-function mostra(testo, tipo) {
-  messaggio.textContent = testo;
-  messaggio.className = 'messaggio ' + tipo;
-}
-
 form.addEventListener('submit', evento => {
   evento.preventDefault();
+  messaggio.textContent = '';
+
   if (leggiCarrello().length === 0) {
-    mostra('Il carrello è vuoto: aggiungi almeno un prodotto.', 'errore');
+    messaggio.textContent = 'Il carrello è vuoto: aggiungi almeno un prodotto.';
     return;
   }
 
-  const nome = document.getElementById('nome').value.trim();
-  const email = document.getElementById('email').value.trim();
-  const indirizzo = document.getElementById('indirizzo').value.trim();
-  const cap = document.getElementById('cap').value.trim();
-  const citta = document.getElementById('citta').value.trim();
-  const pagamento = document.getElementById('pagamento').value;
+  const campoNome = document.getElementById('nome');
+  const campoEmail = document.getElementById('email');
+  const campoIndirizzo = document.getElementById('indirizzo');
+  const campoCap = document.getElementById('cap');
+  const campoCitta = document.getElementById('citta');
+  const campoPagamento = document.getElementById('pagamento');
 
-  if (!nome || !indirizzo || !citta) {
-    mostra('Compila tutti i campi.', 'errore');
-    return;
+  const nome = campoNome.value.trim();
+  const email = campoEmail.value.trim();
+  let giusto = true;
+
+  if (!nome) {
+    segnaErrore(campoNome, 'Errore! Scrivi nome e cognome');
+    giusto = false;
   }
 
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-    mostra('Scrivi un indirizzo email valido.', 'errore');
+    segnaErrore(campoEmail, 'Errore! Email non valida');
+    giusto = false;
+  }
+
+  if (!campoIndirizzo.value.trim()) {
+    segnaErrore(campoIndirizzo, 'Errore! Scrivi l\'indirizzo');
+    giusto = false;
+  }
+
+  if (!/^\d{5}$/.test(campoCap.value.trim())) {
+    segnaErrore(campoCap, 'Errore! 5 cifre');
+    giusto = false;
+  }
+
+  if (!campoCitta.value.trim()) {
+    segnaErrore(campoCitta, 'Errore! Scrivi la città');
+    giusto = false;
+  }
+
+  if (!campoPagamento.value) {
+    segnaErrore(campoPagamento, 'Errore! Scegli il pagamento');
+    giusto = false;
+  }
+
+  if (!giusto) {
     return;
   }
 
-  if (!/^\d{5}$/.test(cap)) {
-    mostra('Il CAP deve avere 5 cifre.', 'errore');
-    return;
-  }
+  const primoNome = nome.split(' ')[0];
+  const nomeGiusto = primoNome.charAt(0).toUpperCase() + primoNome.slice(1);
+  testoConferma.textContent = 'Grazie ' + nomeGiusto + '! Ti abbiamo mandato il riepilogo a ' + email + '.';
 
-  if (!pagamento) {
-    mostra('Scegli un metodo di pagamento.', 'errore');
-    return;
-  }
+  const carrello = leggiCarrello();
+  const totali = calcolaTotali(carrello);
+  let righe = '';
+  carrello.forEach(articolo => {
+    righe += `
+      <li>
+        <span>${articolo.quantita} × ${articolo.nome} <small>${articolo.opzione}</small></span>
+        <b>${formattaPrezzo(articolo.prezzo * articolo.quantita)}</b>
+      </li>`;
+  });
 
-  mostra('Ordine confermato! Grazie per aver scelto KAIVO.', 'ok');
+  riepilogoOrdine.innerHTML = `
+    <ul>${righe}</ul>
+    <p><span>Spedizione</span><b>${totali.spedizione === 0 ? 'Gratis' : formattaPrezzo(totali.spedizione)}</b></p>
+    <p class="riga-totale"><span>Totale</span><b>${formattaPrezzo(totali.totale)}</b></p>
+    <p class="dove">
+      Spedito a ${campoIndirizzo.value.trim()}, ${campoCap.value.trim()} ${campoCitta.value.trim()}<br>
+      Pagamento: ${campoPagamento.options[campoPagamento.selectedIndex].text}
+    </p>`;
+
+  conferma.showModal();
   form.reset();
   salvaCarrello([]);
   mostraTotale();
