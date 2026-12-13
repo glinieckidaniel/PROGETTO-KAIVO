@@ -6,6 +6,8 @@
     "prezzo": 9.90,
     "formato": "250 g",
     "descrizione": "Equilibrata e rotonda, per tutti i giorni.",
+    "disponibile": true,
+    "opzioni": ["Grani", "Moka", "Espresso", "Filtro"],
     "immagine": "../img/prodotti/miscelacasa.webp"
   },
   {
@@ -15,6 +17,8 @@
     "prezzo": 12.50,
     "formato": "250 g",
     "descrizione": "Vivace e profumato, con note di agrumi e fiori.",
+    "disponibile": true,
+    "opzioni": ["Grani", "Moka", "Espresso", "Filtro"],
     "immagine": "../img/prodotti/arabicaetiopia.webp"
   },
   {
@@ -24,6 +28,8 @@
     "prezzo": 10.90,
     "formato": "250 g",
     "descrizione": "Morbido e dolce, con note di cioccolato.",
+    "disponibile": false,
+    "opzioni": ["Grani", "Moka", "Espresso", "Filtro"],
     "immagine": "../img/prodotti/arabicabrasile.webp"
   },
   {
@@ -33,6 +39,8 @@
     "prezzo": 8.90,
     "formato": "250 g",
     "descrizione": "Corpo pieno e crema abbondante.",
+    "disponibile": true,
+    "opzioni": ["Grani", "Moka", "Espresso", "Filtro"],
     "immagine": "../img/prodotti/robustaintensa.webp"
   },
   {
@@ -42,6 +50,8 @@
     "prezzo": 9.50,
     "formato": "250 g",
     "descrizione": "Tostato scuro, pensato per l'espresso.",
+    "disponibile": true,
+    "opzioni": ["Grani", "Moka", "Espresso", "Filtro"],
     "immagine": "../img/prodotti/espressoforte.webp"
   },
   {
@@ -51,6 +61,8 @@
     "prezzo": 7.90,
     "formato": "10 bustine",
     "descrizione": "Una bustina, una tazza. Comode in viaggio.",
+    "disponibile": true,
+    "opzioni": [],
     "immagine": "../img/prodotti/bustinesingole.webp"
   },
   {
@@ -60,6 +72,8 @@
     "prezzo": 8.50,
     "formato": "10 bustine",
     "descrizione": "Il caffè della sera, senza caffeina.",
+    "disponibile": true,
+    "opzioni": [],
     "immagine": "../img/prodotti/bustinedecaf.webp"
   },
   {
@@ -69,6 +83,8 @@
     "prezzo": 18.00,
     "formato": "1-2 tazze",
     "descrizione": "Per il caffè filtrato fatto a mano.",
+    "disponibile": true,
+    "opzioni": [],
     "immagine": "../img/prodotti/dripper.webp"
   },
   {
@@ -78,6 +94,8 @@
     "prezzo": 24.00,
     "formato": "3 tazze",
     "descrizione": "La moka di sempre, per un caffè intenso.",
+    "disponibile": true,
+    "opzioni": [],
     "immagine": "../img/prodotti/moka.webp"
   },
   {
@@ -87,6 +105,8 @@
     "prezzo": 6.50,
     "formato": "100 pezzi",
     "descrizione": "Filtri in carta per il dripper.",
+    "disponibile": true,
+    "opzioni": [],
     "immagine": "../img/prodotti/filtri.webp"
   },
   {
@@ -96,6 +116,8 @@
     "prezzo": 19.00,
     "formato": "2 × 250 g al mese",
     "descrizione": "Due confezioni a casa ogni mese.",
+    "disponibile": true,
+    "opzioni": ["Grani", "Moka", "Espresso", "Filtro"],
     "immagine": "../img/prodotti/abbonamentomensile.webp"
   },
   {
@@ -105,6 +127,8 @@
     "prezzo": 34.00,
     "formato": "2 × 250 g ogni 15 giorni",
     "descrizione": "Per chi beve tanto caffè.",
+    "disponibile": true,
+    "opzioni": ["Grani", "Moka", "Espresso", "Filtro"],
     "immagine": "../img/prodotti/abbonamentoquindicinale.webp"
   }
 ]
