@@ -29,10 +29,15 @@
             </a>
         </div>
     </header>
+    <section class="banner banner-piccolo">
+        <div class="contenitore">
+            <span class="occhiello">Ultimo passo</span>
+            <h1>Checkout</h1>
+            <p>Inserisci i dati per la spedizione e scegli come pagare.</p>
+        </div>
+    </section>
     <main class="pagina">
         <div class="contenitore">
-            <h1>Checkout</h1>
-            <p>Inserisci i dati per la spedizione.</p>
             <p class="totale-ordine">Totale da pagare: <b id="totale-ordine">0,00 €</b></p>
             <form class="modulo" id="form-checkout" novalidate>
                 <label for="nome">Nome e cognome</label>
@@ -54,11 +59,40 @@
                 </select>
                 <button class="bt" type="submit">Conferma ordine</button>
             </form>
-            <div class="messaggio" id="messaggio"></div>
+            <p class="messaggio" id="messaggio"></p>
         </div>
     </main>
+    <dialog class="grazie" id="conferma">
+        <img src="../img/kaivologotransparentbackground.png" alt="KAIVO">
+        <h2>Ordine confermato</h2>
+        <p id="testo-conferma"></p>
+        <div class="riepilogo-ordine" id="riepilogo-ordine"></div>
+        <form method="dialog">
+            <button class="bt">Chiudi</button>
+        </form>
+    </dialog>
     <footer class="piede">
-        <div class="contenitore">
+        <div class="contenitore piede-griglia">
+            <div>
+                <img src="../img/kaivologotransparentbackground.png" alt="KAIVO">
+                <p>
+                    Torrefazione artigianale. Caffè in grani, macinato e in bustine,
+                    tostato da noi.
+                </p>
+            </div>
+            <div>
+                <h4>Negozio</h4>
+                <a href="catalogo.html">Catalogo</a>
+                <a href="catalogo.html?cat=Abbonamenti">Abbonamenti</a>
+                <a href="carrello.html">Carrello</a>
+            </div>
+            <div>
+                <h4>KAIVO</h4>
+                <a href="chi-siamo.html">Chi siamo</a>
+                <a href="contatti.html">Contatti</a>
+            </div>
+        </div>
+        <div class="contenitore piede-fondo">
             <p>© 2026 KAIVO · Progetto scolastico dell'agenzia JDYP</p>
         </div>
     </footer>

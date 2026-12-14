@@ -6,15 +6,56 @@
   color: var(--grigio);
 }
 
-.messaggio {
+.pagina .contenitore > .messaggio {
   margin-top: 18px;
+  color: #c0392b;
   font-weight: 600;
 }
 
-.messaggio.errore {
-  color: #c0392b;
+.banner {
+  background-image:
+    linear-gradient(90deg, rgba(14, 5, 0, 0.85), rgba(14, 5, 0, 0.3)),
+    url('../img/foto/consegna.webp');
 }
 
-.messaggio.ok {
-  color: #2e8b4a;
+.riepilogo-ordine {
+  margin-top: 22px;
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: rgba(255, 248, 240, 0.08);
+  text-align: left;
+}
+
+.riepilogo-ordine ul {
+  list-style: none;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 248, 240, 0.18);
+}
+
+.riepilogo-ordine li,
+.riepilogo-ordine p {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.riepilogo-ordine b {
+  white-space: nowrap;
+}
+
+.riepilogo-ordine small {
+  color: #c9a88e;
+}
+
+.riepilogo-ordine .riga-totale {
+  color: var(--crema);
+  font-size: 1.15rem;
+}
+
+.riepilogo-ordine .dove {
+  display: block;
+  margin-top: 14px;
+  color: #c9a88e;
+  font-size: 0.88rem;
 }
