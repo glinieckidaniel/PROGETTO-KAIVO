@@ -4,7 +4,10 @@ const ricerca = document.getElementById('ricerca');
 const ordine = document.getElementById('ordine');
 
 let prodotti = [];
-let categoria = 'Tutti';
+let categoria = new URLSearchParams(location.search).get('cat') || 'Tutti';
+bottoni.forEach(bottone => {
+  bottone.classList.toggle('attivo', bottone.dataset.categoria === categoria);
+});
 
 function mostraProdotti(lista) {
   griglia.innerHTML = '';

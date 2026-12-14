@@ -28,56 +28,157 @@
             </a>
         </div>
     </header>
-    <main>
-        <section class="pagina">
-            <div class="contenitore">
+        <main>
+        <section class="eroe">
+            <video class="eroe-video" autoplay muted loop playsinline poster="../img/foto/herohome.webp">
+                <source src="../video/hero.mp4" type="video/mp4">
+            </video>
+            <div class="eroe-velo"></div>
+            <div class="contenitore eroe-testo">
                 <span class="occhiello">Torrefazione artigianale</span>
                 <h1>Caffè tostato <em>con cura.</em></h1>
-                <p>Miscele in grani, macinato e in bustine, accessori per prepararlo e
-
-                    abbonamenti. Tostato da noi.</p>
-
+                <p>
+                    Miscele in grani, macinato e in bustine, accessori per prepararlo
+                    e abbonamenti. Tostato da noi.
+                </p>
                 <a class="bt" href="catalogo.html">Scopri il catalogo</a>
+                <a class="bt bt-vetro" href="catalogo.html?cat=Abbonamenti">Abbonamenti</a>
             </div>
         </section>
+
         <section class="vantaggi">
             <div class="contenitore vantaggi-griglia">
                 <div class="vantaggio">
-                    <h3>Spedizione gratuita</h3>
-                    <p>Per gli ordini sopra 50 €</p>
+                    <b>50 €</b>
+                    <p><strong>Spedizione gratuita</strong> sopra questa cifra.</p>
                 </div>
                 <div class="vantaggio">
-                    <h3>Tostato da noi</h3>
-                    <p>In piccole quantità, ogni settimana</p>
+                    <b>1 volta</b>
+                    <p><strong>a settimana</strong> tostiamo, in piccole quantità.</p>
                 </div>
                 <div class="vantaggio">
-                    <h3>Abbonamenti</h3>
-                    <p>Il caffè a casa senza pensarci</p>
+                    <b>2 piani</b>
+                    <p><strong>di abbonamento:</strong> mensile o ogni 15 giorni.</p>
                 </div>
             </div>
         </section>
+
+        <section class="viaggio">
+            <div class="contenitore">
+                <div class="titolo-centro">
+                    <span class="occhiello">Dal chicco alla tazza</span>
+                    <h2>Il viaggio del nostro caffè</h2>
+                </div>
+                <div class="blocco">
+                    <img src="../img/foto/piante.webp" alt="Pianta di caffè con le bacche">
+                    <div>
+                        <span class="numero">01</span>
+                        <h3>Chicchi selezionati</h3>
+                        <p>
+                            Tutto parte dalla scelta dei chicchi. Un buon caffè
+                            comincia da lì.
+                        </p>
+                    </div>
+                </div>
+                <div class="blocco inverso">
+                    <img src="../img/foto/tostatrice.webp" alt="Chicchi appena tostati">
+                    <div>
+                        <span class="numero">02</span>
+                        <h3>Tostatura artigianale</h3>
+                        <p>
+                            Tostiamo noi, in piccole quantità. Il fuoco e il tempo
+                            danno il carattere a ogni miscela.
+                        </p>
+                    </div>
+                </div>
+                <div class="blocco">
+                    <img src="../img/foto/latte.webp" alt="Cappuccino preparato al bancone">
+                    <div>
+                        <span class="numero">03</span>
+                        <h3>Pronto per la tua tazza</h3>
+                        <p>
+                            In grani o macinato, per moka, espresso o filtro. Scegli
+                            tu la macinatura.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section class="categorie">
             <div class="contenitore">
                 <span class="occhiello">Il negozio</span>
-                <h2>Scegli il tuo caffè</h2>
-                <div class="categorie-griglia">
-                    <a class="categoria" href="catalogo.html">
-                        <h3>Arabica</h3>
-                        <p>Dolce e profumato</p>
+                <h2>Scegli per categoria</h2>
+                <div class="mosaico">
+                    <a class="tessera grande" href="catalogo.html?cat=Arabica">
+                        <img src="../img/foto/arabica.webp" alt="">
+                        <div>
+                            <h3>Arabica</h3>
+                            <p>Dolce e profumato</p>
+                        </div>
                     </a>
-                    <a class="categoria" href="catalogo.html">
-                        <h3>Robusta</h3>
-                        <p>Intenso e cremoso</p>
+                    <a class="tessera" href="catalogo.html?cat=Robusta">
+                        <img src="../img/foto/robusta.webp" alt="">
+                        <div>
+                            <h3>Robusta</h3>
+                            <p>Intenso e cremoso</p>
+                        </div>
                     </a>
-                    <a class="categoria" href="catalogo.html">
-                        <h3>Bustine</h3>
-                        <p>Una tazza alla volta</p>
+                    <a class="tessera" href="catalogo.html?cat=Accessori">
+                        <img src="../img/foto/accessori.webp" alt="">
+                        <div>
+                            <h3>Accessori</h3>
+                            <p>Moka, dripper e filtri</p>
+                        </div>
                     </a>
-                    <a class="categoria" href="catalogo.html">
-                        <h3>Accessori</h3>
-                        <p>Moka, dripper e filtri</p>
+                    <a class="tessera" href="catalogo.html?cat=Bustine">
+                        <img src="../img/prodotti/bustinesingole.webp" alt="">
+                        <div>
+                            <h3>Bustine</h3>
+                            <p>Una tazza alla volta</p>
+                        </div>
+                    </a>
+                    <a class="tessera" href="catalogo.html?cat=Abbonamenti">
+                        <img src="../img/prodotti/abbonamentoquindicinale.webp" alt="">
+                        <div>
+                            <h3>Abbonamenti</h3>
+                            <p>Sempre a casa tua</p>
+                        </div>
                     </a>
                 </div>
+            </div>
+        </section>
+
+        <section class="evidenza">
+            <div class="contenitore">
+                <span class="occhiello">In evidenza</span>
+                <h2>I nostri preferiti</h2>
+                <div class="evidenza-griglia" id="evidenza"></div>
+                <a class="bt" href="catalogo.html">Vedi tutto il catalogo</a>
+            </div>
+        </section>
+
+        <section class="piani">
+            <div class="contenitore piani-griglia">
+                <div>
+                    <span class="occhiello">Abbonamenti</span>
+                    <h2>Il caffè a casa tua, senza pensarci</h2>
+                    <p>Scegli ogni quanto riceverlo e la macinatura che preferisci.</p>
+                    <div class="piani-schede">
+                        <a class="piano" href="catalogo.html?cat=Abbonamenti">
+                            <h3>Mensile</h3>
+                            <b>19 €</b>
+                            <p>2 × 250 g al mese</p>
+                        </a>
+                        <a class="piano forte" href="catalogo.html?cat=Abbonamenti">
+                            <h3>Ogni 15 giorni</h3>
+                            <b>34 €</b>
+                            <p>2 × 250 g ogni 15 giorni</p>
+                        </a>
+                    </div>
+                </div>
+                <img class="piani-foto" src="../img/foto/abbonamento.webp"
+                    alt="Scatola KAIVO con due sacchetti di caffè sul tavolo">
             </div>
         </section>
     </main>
@@ -107,6 +208,7 @@
         </div>
     </footer>
     <script src="../js/comune.js"></script>
+        <script src="../js/home.js"></script>
 </body>
 
 </html>
