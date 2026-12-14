@@ -29,28 +29,37 @@
             </a>
         </div>
     </header>
-    <main class="pagina">
-        <div class="contenitore">
-            <span class="occhiello">Contatti</span>
+    <section class="banner">
+        <div class="contenitore"> <span class="occhiello">Contatti</span>
             <h1>Scrivici</h1>
-            <p>Hai una domanda su un ordine o su un abbonamento? Scrivici qui sotto.</p>
-            <form class="modulo" id="form-contatti">
-                <label for="nome">Nome</label>
-                <input type="text" id="nome" name="nome">
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email">
-                <label for="messaggio">Messaggio</label>
-                <textarea id="messaggio" name="messaggio" rows="5"></textarea>
-                <button class="bt" type="submit">Invia</button>
-            </form>
+            <p> Hai una domanda su un ordine o su un abbonamento? Ti rispondiamo entro un giorno. </p>
+        </div>
+    </section>
+    <main class="pagina">
+        <div class="contenitore contatti-griglia">
+            <form class="modulo" id="form-contatti" novalidate> <label for="nome">Nome</label> <input type="text"
+                    id="nome" name="nome"> <label for="email">Email</label> <input type="email" id="email" name="email">
+                <label for="messaggio">Messaggio</label> <textarea id="messaggio" name="messaggio" rows="5"></textarea>
+                <button class="bt" type="submit">Invia</button> </form>
+            <aside class="info"> <img src="../img/foto/contatti.webp" alt="Il team KAIVO al bancone della torrefazione">
+                <h3>Torrefazione KAIVO</h3>
+                <p>Email: kaivo@jdyp.com</p>
+                <p>Orari: dal lunedì al venerdì, 9-18</p>
+            </aside>
         </div>
     </main>
+    <dialog class="grazie" id="grazie"> <img src="../img/kaivologotransparentbackground.png" alt="KAIVO">
+        <h2>Messaggio inviato</h2>
+        <p id="testo-grazie"></p>
+        <form method="dialog"> <button class="bt">Chiudi</button> </form>
+    </dialog>
     <footer class="piede">
         <div class="contenitore">
             <p>© 2026 KAIVO · Progetto scolastico dell'agenzia JDYP</p>
         </div>
     </footer>
     <script src="../js/comune.js"></script>
+    <script src="../js/contatti.js"></script>
 </body>
 
 </html>
