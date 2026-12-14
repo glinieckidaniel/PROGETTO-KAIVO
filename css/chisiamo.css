@@ -1,4 +1,4 @@
-.pagina .contenitore > p {
+.pagina .contenitore>p {
   font-size: 1.15rem;
   max-width: 32em;
 }
@@ -18,4 +18,107 @@
 
 .valore p {
   color: var(--grigio);
+}
+
+.banner {
+  background-image: linear-gradient(90deg, rgba(14, 5, 0, 0.85), rgba(14, 5, 0, 0.3)), url('../img/foto/tostatrice.webp');
+}
+
+h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.storia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.storia img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 26px;
+  box-shadow: 0 30px 60px rgba(60, 18, 0, 0.22);
+}
+
+.storia p {
+  margin-top: 12px;
+  color: var(--grigio);
+  font-size: 1.1rem;
+}
+
+.valore {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.valore:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(60, 18, 0, 0.12);
+}
+
+.valore svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  width: 34px;
+  height: 34px;
+  margin-bottom: 10px;
+  color: var(--arancio);
+}
+
+.valori {
+  margin-top: 72px;
+}
+
+.team {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 56px;
+  align-items: center;
+  margin-top: 90px;
+}
+
+.team>div>p {
+  margin-top: 12px;
+  color: var(--grigio);
+  font-size: 1.1rem;
+}
+
+.team img {
+  width: 100%;
+  border-radius: 26px;
+  box-shadow: 0 30px 60px rgba(60, 18, 0, 0.22);
+}
+
+.team-nomi {
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.team-nomi h3 {
+  padding: 14px 18px;
+  border-left: 4px solid var(--arancio);
+  border-radius: var(--raggio);
+  background: var(--crema);
+  font-size: 1.05rem;
+}
+
+@media (max-width: 800px) {
+  .team {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .storia {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
 }
